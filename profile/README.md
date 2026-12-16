@@ -9,6 +9,8 @@
     <a href="https://tigerless.ai">tigerless.ai</a>
     &nbsp;·&nbsp;
     <a href="https://www.tigerless.com">tigerless.com</a>
+    &nbsp;·&nbsp;
+    <a href="https://discord.gg/p6sczcxCVH">Discord</a>
   </p>
 </div>
 
